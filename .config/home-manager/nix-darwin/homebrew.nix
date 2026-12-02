@@ -96,11 +96,8 @@
       "google-drive"
       "hhkb"
       "lache-sys/tap/kamvas-pro-13-2-5k-driver"
-      "lache-sys/tap/magical-8bit-plug"
-      "lache-sys/tap/magical-fds-plug"
       "lache-sys/tap/prospect"
       "retroarch-metal"
-      "lache-sys/tap/sana-8bit-vst"
       "scansnap-home"
       "veracrypt-fuse-t"
     ];

@@ -59,11 +59,10 @@
     in
     {
       darwinConfigurations = {
-        SATA512 = nix-darwin.lib.darwinSystem {
+        Skuld = nix-darwin.lib.darwinSystem {
           system = "aarch64-darwin";
           modules = [
             ./nix-darwin/defaults.nix
-            ./nix-darwin/homebrew.nix
           ];
         };
         Verdandi = nix-darwin.lib.darwinSystem {
@@ -75,70 +74,13 @@
         };
       };
       homeConfigurations = {
-        "lache-sys@OSNDTJFA" = home-manager.lib.homeManagerConfiguration {
-          extraSpecialArgs = { inherit inputs; };
-          pkgs = nixpkgs.legacyPackages.x86_64-linux;
+        "lache-sys@Skuld.local" = home-manager.lib.homeManagerConfiguration {
+          extraSpecialArgs = {
+            inherit inputs;
+          };
+          pkgs = nixpkgs.legacyPackages.aarch64-darwin;
           # Specify your home configuration modules here, for example,
           # the path to your home.nix.
-          modules = [
-            ./home.nix
-            ./programs/alacritty.nix
-            ./programs/bash.nix
-            ./programs/btop.nix
-            ./programs/cargo.nix
-            ./programs/git.nix
-            ./programs/mpv.nix
-            ./programs/npm.nix
-            ./programs/ranger.nix
-            ./programs/rclone.nix
-            ./programs/ssh.nix
-            ./programs/starship.nix
-            ./programs/texlive.nix
-            ./programs/tmux.nix
-            ./programs/tmuxinator.nix
-            ./programs/vim.nix
-            ./programs/zsh.nix
-            ./services/gpg-agent.nix
-            ./xdg/btop.nix
-            ./xdg/clamav.nix
-            ./xdg/myrc.nix
-            ./xdg/ranger.nix
-            ./xdg/vimt.nix
-          ];
-        };
-        "lache-sys@SATA512.local" = home-manager.lib.homeManagerConfiguration {
-          extraSpecialArgs = { inherit inputs; };
-          pkgs = nixpkgs.legacyPackages.aarch64-darwin;
-          modules = [
-            ./home.nix
-            ./programs/alacritty.nix
-            ./programs/bash.nix
-            ./programs/btop.nix
-            ./programs/cargo.nix
-            ./programs/git.nix
-            ./programs/mpv.nix
-            ./programs/npm.nix
-            ./programs/ranger.nix
-            ./programs/rclone.nix
-            ./programs/ssh.nix
-            ./programs/starship.nix
-            ./programs/texlive.nix
-            ./programs/tmux.nix
-            ./programs/tmuxinator.nix
-            ./programs/vim.nix
-            ./programs/zsh.nix
-            ./services/gpg-agent.nix
-            ./xdg/bettercmdtab.nix
-            ./xdg/btop.nix
-            ./xdg/clamav.nix
-            ./xdg/myrc.nix
-            ./xdg/ranger.nix
-            ./xdg/vimt.nix
-          ];
-        };
-        "lache-sys@Verdandi.local" = home-manager.lib.homeManagerConfiguration {
-          extraSpecialArgs = { inherit inputs; };
-          pkgs = nixpkgs.legacyPackages.aarch64-darwin;
           modules = [
             ./home.nix
             ./programs/alacritty.nix
@@ -167,6 +109,38 @@
           ];
           # Optionally use extraSpecialArgs
           # to pass through arguments to home.nix
+        };
+        "lache-sys@Verdandi.local" = home-manager.lib.homeManagerConfiguration {
+          extraSpecialArgs = {
+            inherit inputs;
+          };
+          pkgs = nixpkgs.legacyPackages.aarch64-darwin;
+          modules = [
+            ./home.nix
+            ./programs/alacritty.nix
+            ./programs/bash.nix
+            ./programs/btop.nix
+            ./programs/cargo.nix
+            ./programs/git.nix
+            ./programs/mpv.nix
+            ./programs/npm.nix
+            ./programs/ranger.nix
+            ./programs/rclone.nix
+            ./programs/ssh.nix
+            ./programs/starship.nix
+            ./programs/texlive.nix
+            ./programs/tmux.nix
+            ./programs/tmuxinator.nix
+            ./programs/vim.nix
+            ./programs/zsh.nix
+            ./services/gpg-agent.nix
+            ./xdg/bettercmdtab.nix
+            ./xdg/btop.nix
+            ./xdg/clamav.nix
+            ./xdg/myrc.nix
+            ./xdg/ranger.nix
+            ./xdg/vimt.nix
+          ];
         };
       };
     };

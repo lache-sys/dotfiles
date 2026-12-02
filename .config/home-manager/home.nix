@@ -11,8 +11,11 @@ let
   aozora-mincho = pkgs.callPackage ./mkderivation/aozora-mincho.nix { };
   corporate-logo-rounded = pkgs.callPackage ./mkderivation/corporate-logo-rounded.nix { };
   gputeks = pkgs.callPackage ./mkderivation/gputeks.nix { };
+  ikea-availability-checker= pkgs.callPackage ./mkderivation/ikea-availability-checker.nix { };
   kh-dot = pkgs.callPackage ./mkderivation/kh-dot.nix { };
+  macpow = pkgs.callPackage ./mkderivation/macpow.nix { };
   mgenplus = pkgs.callPackage ./mkderivation/mgenplus.nix { };
+  nativets = pkgs.callpackage ./mkderivation/nativets.nix { };
   np2kai = pkgs.callPackage ./mkderivation/np2kai.nix { };
   ntsc-rs = pkgs.callPackage ./mkderivation/ntsc-rs.nix { };
   rounded-l-mgenplus = pkgs.callPackage ./mkderivation/rounded-l-mgenplus.nix { };
@@ -31,7 +34,7 @@ in
   home = {
     username = "lache-sys";
     homeDirectory = if pkgs.stdenv.hostPlatform.isDarwin then "/Users/lache-sys" else "/home/lache-sys";
-    stateVersion = "26.05";
+    stateVersion = "26.11";
 # Please read the comment before changing.
     sessionPath = [
       "${config.home.homeDirectory}/.local/bin"
@@ -71,6 +74,7 @@ in
       aozora-mincho
       corporate-logo-rounded
       gputeks
+      ikea-availability-checker
       kh-dot
       mgenplus
       np2kai
@@ -133,6 +137,7 @@ in
       pkgs.ia-writer-quattro
       pkgs.imagemagickBig
       pkgs.img2pdf
+      pkgs.impactor
       pkgs.ipafont
       pkgs.ipaexfont
       pkgs.ipatool
@@ -143,6 +148,7 @@ in
       pkgs.less
       pkgs.libaacs
       pkgs.libao
+      pkgs.libbde
       pkgs.libcaca
       pkgs.libisoburn
       pkgs.libogg
@@ -209,13 +215,13 @@ in
       rounded-mgenplus
       rounded-x-mgenplus
       rusty-backup
-      tiny5
       x5y8pxnegaclip
       x5y8pxnegatape
       x8y12pxdenkichip
       ymfm
     ] ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
       authme
+      macpow
       pkgs.apple-sdk
       pkgs.brewCasks.affinity
       pkgs.brewCasks.alfred
@@ -234,6 +240,7 @@ in
       pkgs.brewCasks.syntax-highlight
       pkgs.brewCasks.tactile
       pkgs.brewCasks.twine-app
+      pkgs.brewCasks.virtualbuddy
       pkgs.brewCasks.whatcable
       pkgs.brewCasks.zoom
       pkgs.darwin.libiconv
@@ -245,6 +252,7 @@ in
       pkgs.vlc-bin
       pkgs.xquartz
       tag
+      tiny5
       ume
     ] ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
       pkgs.a2jmidid

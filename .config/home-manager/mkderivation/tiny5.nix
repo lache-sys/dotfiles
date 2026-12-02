@@ -20,20 +20,18 @@ stdenv.mkDerivation (finalAttrs: {
   };
 
   nativeBuildInputs = [
+    pkgs.libxml2
+    pkgs.libxslt
     pkgs.python315
   ];
 
   installPhase = ''
-    runHook preInstall
-
     mkdir -p $out/share/fonts/opentype
     mkdir -p $out/share/fonts/truetype
 
     install -D -t $out/share/fonts/opentype $src/fonts/otf/*.otf
     install -D -t $out/share/fonts/truetype $src/fonts/ttf/*.ttf
     install -D -t $out/share/fonts/truetype $src/fonts/variable/*.ttf
-
-    runHook postInstall
   '';
 
   passthru.updateScript = nix-update-script { };

@@ -31,6 +31,7 @@ if [[ "$(uname)" == "Darwin" ]]; then
   nix run home-manager/master -- switch --flake .#$(whoami)@$(scutil --get ComputerName).local
   home-manager switch --flake .#$(whoami)@$(scutil --get ComputerName).local
   sudo nix run nix-darwin -- switch --flake .#$(scutil --get ComputerName)
+  codesign --force --deep --sign - "${HOME}/Applications/Home Manager Apps/Cog.app"
 elif [[ "$(uname)" == "Linux" ]]; then
   nix run home-manager/master -- switch --flake .#$(whoami)@$(cat /etc/hostname)
   home-manager switch --flake .#$(whoami)@$(cat /etc/hostname)

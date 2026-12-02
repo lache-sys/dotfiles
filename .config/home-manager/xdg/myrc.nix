@@ -189,6 +189,7 @@
               nix run home-manager/master -- switch --flake .#$(whoami)@$(scutil --get ComputerName).local
               brew update
               sudo nix run nix-darwin -- switch --flake .#$(scutil --get ComputerName)
+              codesign --force --deep --sign - "${config.home.homeDirectory}/Applications/Home Manager Apps/Cog.app"
             elif [[ "$(uname)" == "Linux" ]]; then
               nix run home-manager/master -- switch --flake .#$(whoami)@$(cat /etc/hostname)
             fi
