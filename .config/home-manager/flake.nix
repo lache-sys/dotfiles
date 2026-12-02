@@ -63,6 +63,7 @@
           system = "aarch64-darwin";
           modules = [
             ./nix-darwin/defaults.nix
+            ./nix-darwin/homebrew.nix
           ];
         };
         Verdandi = nix-darwin.lib.darwinSystem {
