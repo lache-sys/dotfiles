@@ -72,7 +72,7 @@
           extraSpecialArgs = {
             inherit inputs;
           };
-          pkgs = nixpkgs.legacyPackages.aarch64-darwin;
+          pkgs = nixpkgs.legacyPackages.x86_64-linux;
           modules = [
             ./home.nix
             ./programs/alacritty.nix
