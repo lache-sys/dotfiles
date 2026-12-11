@@ -105,6 +105,17 @@
             git push
             return 0
           }
+          function hmnews_main () {
+            local _pwd=''${PWD}
+            cd ${config.home.homeDirectory}/.config/home-manager
+            if [[ "$(uname)" == "Darwin" ]]; then
+              nix run home-manager/master -- news --flake .#$(whoami)@$(scutil --get ComputerName).local
+            elif [[ "$(uname)" == "Linux" ]]; then
+              nix run home-manager/master -- news --flake .#$(whoami)@$(cat /etc/hostname)
+            fi
+            cd "''${_pwd}"
+            return 0
+          }
           function iclean_main () {
             local _pwd=''${PWD}
             if [[ "$(uname)" == "Darwin" ]]; then
@@ -309,8 +320,9 @@
           alias d2u='dos2unix'
           alias freshclam='freshclam_main'
           alias gaa='git add -A'
+          alias gadf='git -C "${config.home.homeDirectory}/Git/dotfiles" add -N'
           alias gpa='gpa_main'
-          alias hmnews='nix run home-manager/master -- news --flake .#$(whoami)@$(hostname).local'
+          alias hmnews='hmnews_main'
           alias img2webp='img2webp_main'
           alias itlbkup='itlbkup_main'
           alias less='bat'

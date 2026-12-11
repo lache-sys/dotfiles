@@ -1,0 +1,9 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -1,5 +1,5 @@
+ [workspace]
+-members = ["crates/*", "xtask"]
++members = ["crates/gui", "crates/ntscrs", "crates/openfx-plugin", "xtask"]
+ resolver = "2"
+ 
+ [workspace.lints.clippy]

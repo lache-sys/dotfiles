@@ -14,6 +14,7 @@ if [[ "$(uname)" == "Darwin" ]]; then
   fi
   sudo nix run nix-darwin#darwin-uninstaller
 fi
+nix run home-manager/master -- switch --flake .#Uninstall
 /nix/nix-installer uninstall --no-confirm
 echo "See you again!"
 exit 0

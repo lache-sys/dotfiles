@@ -2,8 +2,16 @@
   lib,
   rustPlatform,
   fetchFromGitHub,
-  pkgs,
+  pkg-config,
+  fontconfig,
+  glib,
+  gst_all_1,
+  libwebp,
+  libxkbcommon,
+  openssl,
+  vulkan-loader,
   stdenv,
+  wayland,
   nix-update-script,
 }:
 
@@ -22,28 +30,28 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   cargoHash = "sha256-tEC0W8A+vSMjqfL34vRHFhmd/IvvGvpa3WmSG0mBJdA=";
 
+  patches = [
+    ./patches/cargo.patch
+  ];
+
   nativeBuildInputs = [
-    pkgs.pkg-config
+    pkg-config
     rustPlatform.bindgenHook
   ];
 
   buildInputs = [
-    pkgs.fontconfig
-    pkgs.glib
-    pkgs.gst_all_1.gst-plugins-base
-    pkgs.gst_all_1.gstreamer
-    pkgs.libwebp
-    pkgs.libxkbcommon
-    pkgs.openssl
-    pkgs.vulkan-loader
+    fontconfig
+    glib
+    gst_all_1.gst-plugins-base
+    gst_all_1.gstreamer
+    libwebp
+    libxkbcommon
+    openssl
+    vulkan-loader
   ]
   ++ lib.optionals stdenv.hostPlatform.isLinux [
-    pkgs.wayland
+    wayland
   ];
-
-  patchPhase = ''
-    substituteInPlace Cargo.toml --replace-fail "members = [\"crates/*\", \"xtask\"]" "members = [\"crates/gui\", \"crates/ntscrs\", \"xtask\"]"
-  '';
 
   passthru.updateScript = nix-update-script { };
 

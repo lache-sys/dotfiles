@@ -102,6 +102,10 @@
 
 
           def main():
+            parser = argparse.ArgumentParser(description='.') 
+            parser.add_argument('-i', '--input', help='Input. (required)',
+                                required=True)
+            args = parser.parse_args()
             init()
             sys.exit()
 
@@ -127,11 +131,7 @@
 
 
           if __name__ == "__main__":
-            parser = argparse.ArgumentParser(description='.') 
-            parser.add_argument('-i', '--input', help='Input. (required)',
-                                required=True)
-            args = parser.parse_args()
-            main(args.input)
+            main()
         '';
       };
       "vim/template/t.zsh" = {

@@ -59,13 +59,6 @@
     in
     {
       darwinConfigurations = {
-        Skuld = nix-darwin.lib.darwinSystem {
-          system = "aarch64-darwin";
-          modules = [
-            ./nix-darwin/defaults.nix
-            ./nix-darwin/homebrew.nix
-          ];
-        };
         Verdandi = nix-darwin.lib.darwinSystem {
           system = "aarch64-darwin";
           modules = [
@@ -75,13 +68,11 @@
         };
       };
       homeConfigurations = {
-        "lache-sys@Skuld.local" = home-manager.lib.homeManagerConfiguration {
+        "lache-sys@OSNDTJFA" = home-manager.lib.homeManagerConfiguration {
           extraSpecialArgs = {
             inherit inputs;
           };
           pkgs = nixpkgs.legacyPackages.aarch64-darwin;
-          # Specify your home configuration modules here, for example,
-          # the path to your home.nix.
           modules = [
             ./home.nix
             ./programs/alacritty.nix
@@ -101,15 +92,12 @@
             ./programs/vim.nix
             ./programs/zsh.nix
             ./services/gpg-agent.nix
-            ./xdg/bettercmdtab.nix
             ./xdg/btop.nix
             ./xdg/clamav.nix
             ./xdg/myrc.nix
             ./xdg/ranger.nix
             ./xdg/vimt.nix
           ];
-          # Optionally use extraSpecialArgs
-          # to pass through arguments to home.nix
         };
         "lache-sys@Verdandi.local" = home-manager.lib.homeManagerConfiguration {
           extraSpecialArgs = {
@@ -141,6 +129,15 @@
             ./xdg/myrc.nix
             ./xdg/ranger.nix
             ./xdg/vimt.nix
+          ];
+        };
+        "Uninstall" = home-manager.lib.homeManagerConfiguration {
+          extraSpecialArgs = {
+            inherit inputs;
+          };
+          pkgs = nixpkgs.legacyPackages.aarch64-darwin;
+          modules = [
+            ./uninstall/home.nix
           ];
         };
       };

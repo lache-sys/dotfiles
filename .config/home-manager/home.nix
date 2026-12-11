@@ -9,6 +9,7 @@
 let
   authme = pkgs.callPackage ./mkderivation/authme/default.nix { };
   aozora-mincho = pkgs.callPackage ./mkderivation/aozora-mincho.nix { };
+  cd-ripper = pkgs.callPackage ./mkderivation/cd-ripper.nix { };
   corporate-logo-rounded = pkgs.callPackage ./mkderivation/corporate-logo-rounded.nix { };
   gputeks = pkgs.callPackage ./mkderivation/gputeks.nix { };
   ikea-availability-checker= pkgs.callPackage ./mkderivation/ikea-availability-checker.nix { };
@@ -17,12 +18,14 @@ let
   mgenplus = pkgs.callPackage ./mkderivation/mgenplus.nix { };
   nativets = pkgs.callpackage ./mkderivation/nativets.nix { };
   np2kai = pkgs.callPackage ./mkderivation/np2kai.nix { };
-  ntsc-rs = pkgs.callPackage ./mkderivation/ntsc-rs.nix { };
+  ntsc-rs = pkgs.callPackage ./mkderivation/ntsc-rs/default.nix { };
+  prn = pkgs.callPackage ./mkderivation/prn.nix { };
   rounded-l-mgenplus = pkgs.callPackage ./mkderivation/rounded-l-mgenplus.nix { };
   rounded-mgenplus = pkgs.callPackage ./mkderivation/rounded-mgenplus.nix { };
   rounded-x-mgenplus = pkgs.callPackage ./mkderivation/rounded-x-mgenplus.nix { };
   rusty-backup = pkgs.callPackage ./mkderivation/rusty-backup.nix { };
   tag = pkgs.callPackage ./mkderivation/tag.nix { };
+  textcolor = pkgs.callPackage ./mkderivation/textcolor.nix { };
   tiny5 = pkgs.callPackage ./mkderivation/tiny5.nix { };
   ume = pkgs.callPackage ./mkderivation/ume.nix { };
   x5y8pxnegaclip = pkgs.callPackage ./mkderivation/x5y8pxnegaclip.nix { };
@@ -72,6 +75,7 @@ in
     });
     packages = [
       aozora-mincho
+      cd-ripper
       corporate-logo-rounded
       gputeks
       ikea-availability-checker
@@ -211,10 +215,12 @@ in
       pkgs.yt-dlp
       pkgs.zoxide
       pkgs.zilla-slab
+      prn
       rounded-l-mgenplus
       rounded-mgenplus
       rounded-x-mgenplus
       rusty-backup
+      textcolor
       x5y8pxnegaclip
       x5y8pxnegatape
       x8y12pxdenkichip
@@ -225,7 +231,6 @@ in
       pkgs.apple-sdk
       pkgs.brewCasks.affinity
       pkgs.brewCasks.alfred
-      pkgs.brewCasks.bartender
       pkgs.brewCasks.bettercmdtab
       pkgs.brewCasks.bettertouchtool
       pkgs.brewCasks.cog-app
@@ -233,12 +238,15 @@ in
       pkgs.brewCasks.discord
       pkgs.brewCasks.handbrake-app
       pkgs.brewCasks.hotkeyclash
+      pkgs.brewCasks.khua
       pkgs.brewCasks.mactoy
+      pkgs.brewCasks.network-share-mounter
       pkgs.brewCasks.opendisplay
       pkgs.brewCasks.puremac
       pkgs.brewCasks.quicklook-video
       pkgs.brewCasks.syntax-highlight
       pkgs.brewCasks.tactile
+      pkgs.brewCasks."thaw@beta"
       pkgs.brewCasks.twine-app
       pkgs.brewCasks.virtualbuddy
       pkgs.brewCasks.whatcable
@@ -247,6 +255,7 @@ in
       pkgs.darwin.trash
       pkgs.duti
       pkgs.mas
+      pkgs.mist
       pkgs.pam-reattach
       pkgs.pinentry_mac
       pkgs.vlc-bin
@@ -257,8 +266,8 @@ in
     ] ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
       pkgs.a2jmidid
       pkgs.caffeine-ng
-      pkgs.carla
       pkgs.cryptomator
+      pkgs.dvgrab
       pkgs.freefilesync
       pkgs.libglvnd
       pkgs.mesa

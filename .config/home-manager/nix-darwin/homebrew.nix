@@ -26,6 +26,7 @@
       "lache-sys/tap/8bitdo-ps3-pairing-tool"
       "adguard"
       "adobe-creative-cloud"
+      "lache-sys/tap/daisy"
       "lache-sys/tap/duckstation"
       "lache-sys/tap/font-4x4kana"
       "font-aguafina-script"
@@ -111,6 +112,7 @@
       "Jump Desktop" = 524141863;
       "LINE" = 539883307;
       "Mp3tag" = 1532597159;
+      "Pause" = 1599313358;
       "Photo Naminator" = 1598189356;
       "Pine Player Pro" = 6474128342;
       "Pure Paste" = 1611378436;
