@@ -109,7 +109,7 @@ in
       pkgs.docker
       pkgs.docker-compose
       pkgs.docutils
-      pkgs.dolphin-emu
+#       pkgs.dolphin-emu
       pkgs.dos2unix
       pkgs.dosbox-x
       pkgs.dvdauthor
@@ -232,21 +232,15 @@ in
       pkgs.brewCasks.affinity
       pkgs.brewCasks.alfred
       pkgs.brewCasks.bettercmdtab
-      pkgs.brewCasks.bettertouchtool
       pkgs.brewCasks.cog-app
       pkgs.brewCasks.cryptomator
       pkgs.brewCasks.discord
       pkgs.brewCasks.handbrake-app
-      pkgs.brewCasks.hotkeyclash
-      pkgs.brewCasks.khua
       pkgs.brewCasks.mactoy
-      pkgs.brewCasks.network-share-mounter
-      pkgs.brewCasks.opendisplay
       pkgs.brewCasks.puremac
       pkgs.brewCasks.quicklook-video
       pkgs.brewCasks.syntax-highlight
-      pkgs.brewCasks.tactile
-      pkgs.brewCasks."thaw@beta"
+      pkgs.brewCasks.thaw
       pkgs.brewCasks.twine-app
       pkgs.brewCasks.virtualbuddy
       pkgs.brewCasks.whatcable

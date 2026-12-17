@@ -11,6 +11,7 @@
       settings = {
         "*" = {
           ForwardX11 = true;
+          KexAlgorithms = "^mlkem768x25519-sha256";
           XAuthLocation = "${pkgs.xauth}";
         };
         PBS = {
@@ -23,6 +24,15 @@
           RemoteCommand = "none";
         };
         Proxmox = {
+          AddKeysToAgent = "ask";
+          KbdInteractiveAuthentication = false;
+          PasswordAuthentication = false;
+          Port = 22;
+          PreferredAuthentications = "publickey";
+          PubkeyAuthentication = true;
+          RemoteCommand = "none";
+        };
+        SoniqBoom = {
           AddKeysToAgent = "ask";
           KbdInteractiveAuthentication = false;
           PasswordAuthentication = false;

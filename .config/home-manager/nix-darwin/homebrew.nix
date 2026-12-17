@@ -22,7 +22,6 @@
       "dvdbackup"
     ];
     casks = [
-      "lache-sys/tap/8bitdo-firmware-updater"
       "lache-sys/tap/8bitdo-ps3-pairing-tool"
       "adguard"
       "adobe-creative-cloud"

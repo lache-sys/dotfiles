@@ -304,6 +304,9 @@
             if [[ -x /Applications/BrightIntosh.app ]]; then
               alias brightintosh='open -a BrightIntosh && /Applications/BrightIntosh.app/Contents/Resources/cli.sh'
             fi
+            if [[ -x ${config.home.homeDirectory}/Applications/DAISY.app ]]; then
+              alias daisy='DAISY_ARCH=arm64 ${config.home.homeDirectory}/Applications/DAISY.app/Contents/MacOS/DAISY'
+            fi
             if [[ -x ${config.home.homeDirectory}/Applications/MP4M.app ]]; then
               alias mp4m='${config.home.homeDirectory}/Applications/MP4M.app/Contents/MacOS/MP4M'
             elif [[ -x /Applications/MP4M.app ]]; then
