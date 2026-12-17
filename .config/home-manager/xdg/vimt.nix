@@ -88,6 +88,7 @@
           # Title  
 
           <!-- toc -->  
+          <!-- tocstop -->  
         '';
       };
       "vim/template/t.py" = {

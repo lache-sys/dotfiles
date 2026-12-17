@@ -179,6 +179,10 @@
             cd "''${_pwd}"
             return 0
           }
+          function mdt_main () {
+            markdown-toc --bullets "-" -i "''${1}"
+            return 0
+          }
           function mkdire_main () {
             for i in $(seq 1 ''${2}); do
               mkdir "emg__$(printf %01d ''${1})-$(printf %02d ''${i})"
@@ -331,6 +335,7 @@
           alias less='bat'
           alias ls='eza --icons --group-directories-first'
           alias lsg='lsg_main'
+          alias mdt='mdt_main'
           alias mpvreset='mpv --reset-on-next-file=all'
           alias nixall='nixall_main'
           alias nixfix='sudo nix-store --verify --check-contents --repair'

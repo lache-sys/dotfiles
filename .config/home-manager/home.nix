@@ -16,7 +16,7 @@ let
   kh-dot = pkgs.callPackage ./mkderivation/kh-dot.nix { };
   macpow = pkgs.callPackage ./mkderivation/macpow.nix { };
   mgenplus = pkgs.callPackage ./mkderivation/mgenplus.nix { };
-  nativets = pkgs.callpackage ./mkderivation/nativets.nix { };
+  nativets = pkgs.callPackage ./mkderivation/nativets.nix { };
   np2kai = pkgs.callPackage ./mkderivation/np2kai.nix { };
   ntsc-rs = pkgs.callPackage ./mkderivation/ntsc-rs/default.nix { };
   prn = pkgs.callPackage ./mkderivation/prn.nix { };
@@ -24,6 +24,7 @@ let
   rounded-mgenplus = pkgs.callPackage ./mkderivation/rounded-mgenplus.nix { };
   rounded-x-mgenplus = pkgs.callPackage ./mkderivation/rounded-x-mgenplus.nix { };
   rusty-backup = pkgs.callPackage ./mkderivation/rusty-backup.nix { };
+  segno = pkgs.callPackage ./mkderivation/segno.nix { };
   tag = pkgs.callPackage ./mkderivation/tag.nix { };
   textcolor = pkgs.callPackage ./mkderivation/textcolor.nix { };
   tiny5 = pkgs.callPackage ./mkderivation/tiny5.nix { };
@@ -81,6 +82,7 @@ in
       ikea-availability-checker
       kh-dot
       mgenplus
+      nativets
       np2kai
       ntsc-rs
       pkgs._7zz
@@ -220,6 +222,7 @@ in
       rounded-mgenplus
       rounded-x-mgenplus
       rusty-backup
+      segno
       textcolor
       x5y8pxnegaclip
       x5y8pxnegatape
@@ -295,9 +298,6 @@ in
   };
   programs = {
     home-manager = {
-      enable = true;
-    };
-    gpg = {
       enable = true;
     };
   };

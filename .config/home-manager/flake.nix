@@ -80,6 +80,7 @@
             ./programs/btop.nix
             ./programs/cargo.nix
             ./programs/git.nix
+            ./programs/gpg.nix
             ./programs/mpv.nix
             ./programs/npm.nix
             ./programs/ranger.nix
@@ -111,6 +112,7 @@
             ./programs/btop.nix
             ./programs/cargo.nix
             ./programs/git.nix
+            ./programs/gpg.nix
             ./programs/mpv.nix
             ./programs/npm.nix
             ./programs/ranger.nix

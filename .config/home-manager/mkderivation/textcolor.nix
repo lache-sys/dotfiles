@@ -7,14 +7,14 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "textcolor";
-  version = "0-unstable-2026-12-10";
+  version = "1.0";
   pyproject = true;
 
   src = fetchFromGitea {
     domain = "codeberg.org";
     owner = "lache-sys";
     repo = "textcolor";
-    rev = "c55c5e25048bfe7de44d5883ea58dea1d77ff4fc";
+    tag = "v${finalAttrs.version}";
     hash = "sha256-EU69PPKxa+Ck4c7+KHSLCsttOdQNjrO/BsDguvwmEGk=";
   };
 
@@ -31,6 +31,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   meta = {
     description = "A Python script inspired by hashColor (https://apps.apple.com/jp/app/hashcolor/id1447058433";
     homepage = "https://codeberg.org/lache-sys/textcolor";
+    changelog = "https://codeberg.org/lache-sys/textcolor/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ ];
     mainProgram = "textcolor";

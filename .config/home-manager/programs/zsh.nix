@@ -17,6 +17,9 @@
         function _lsg_main () {
           _files -W ./
         }
+        function _mdt_main () {
+          _files -g '*.md' -W ./
+        }
         function _openanyway_main () {
           _files -g '*.app' -W ./
         }
@@ -35,6 +38,7 @@
         compdef clamdf_main _clamdf_main
         compdef cut4dl_main _cut4dl_main
         compdef lsg_main _lsg_main
+        compdef mdt_main _mdt_main
         compdef openanyway_main _openanyway_main
         compdef pdf2png350_main _pdf2png350_main
         compdef urlfromtsv_main _urlfromtsv_main

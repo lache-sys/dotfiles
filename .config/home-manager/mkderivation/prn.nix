@@ -7,14 +7,14 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "prn";
-  version = "0-unstable-2026-12-10";
+  version = "1.0";
   pyproject = true;
 
   src = fetchFromGitea {
     domain = "codeberg.org";
     owner = "lache-sys";
     repo = "prn";
-    rev = "fba386247418e6c44135b2ef07cef89e4ba5aafc";
+    tag = "v${finalAttrs.version}";
     hash = "sha256-RviAb1og6DrnE8dP73lQJz6A+aEutro5545N5GmBM/w=";
   };
 
@@ -31,6 +31,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   meta = {
     description = "";
     homepage = "https://codeberg.org/lache-sys/prn";
+    changelog = "https://codeberg.org/lache-sys/prn/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ ];
     mainProgram = "prn";

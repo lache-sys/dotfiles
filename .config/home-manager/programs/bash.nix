@@ -20,6 +20,9 @@
         function _lsg_main () {
           _filedir -d
         }
+        function _mdt_main () {
+          _filedir md
+        }
         function _openanyway_main () {
           _filedir app
         }
@@ -41,6 +44,7 @@
         complete -F _clamdf_main clamdf_main
         complete -F _cut4dl_main cut4dl_main
         complete -F _lsg_main lsg_main
+        complete -F _mdt_main mdt_main
         complete -F _openanyway_main openanyway_main
         complete -F _pdf2png350_main pdf2png350_main
         complete -F _urlfromtsv_main urlfromtsv_main

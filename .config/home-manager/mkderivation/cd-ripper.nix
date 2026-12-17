@@ -7,14 +7,14 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "cd-ripper";
-  version = "0-unstable-2026-12-10";
+  version = "1.0";
   pyproject = true;
 
   src = fetchFromGitea {
     domain = "codeberg.org";
     owner = "lache-sys";
     repo = "cd-ripper";
-    rev = "b0575005c28b47154e607e5065b20c3208142217";
+    tag = "v${finalAttrs.version}";
     hash = "sha256-NDwLRLzoLlP+oZ6VbihLvyaiRr/aETUx41GHIGGkek8=";
   };
 
@@ -31,6 +31,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   meta = {
     description = "";
     homepage = "https://codeberg.org/lache-sys/cd-ripper";
+    changelog = "https://codeberg.org/lache-sys/cd-ripper/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ ];
     mainProgram = "cd-ripper";
