@@ -96,6 +96,7 @@
           #!/usr/bin/env python3
           # -*- coding: utf-8 -*-
 
+          from pathlib import Path
           import argparse
           import logging
           import os
@@ -112,12 +113,12 @@
 
 
           def init():
-            os.chdir(os.path.dirname(os.path.abspath(__file__)))
+            os.chdir(Path(__file__).resolve().parent)
             return
 
 
           def logger_settings():
-            fn = os.path.splitext(os.path.basename(sys.argv[0]))[0]
+            fn = Path(__file__).stem
             handler = logging.StreamHandler()
             logging.basicConfig(
               level = logging.DEBUG,

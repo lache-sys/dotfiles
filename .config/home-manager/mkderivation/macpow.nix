@@ -7,17 +7,17 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "macpow";
-  version = "0.1.22";
+  version = "0.3.0";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "k06a";
     repo = "macpow";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-PC49X+l60DvBw+dd0rxG/EOxQVDuDy0G5mIdNWtaj1c=";
+    hash = "sha256-OVu3pilND/S5VGRd46XPHNZZdBr+jlLjviStr0BShvg=";
   };
 
-  cargoHash = "sha256-JZ4n2Xv7nnRfrVtJRbhydnvbYifXqL1iiXUwBARVceU=";
+  cargoHash = "sha256-DQeAIJLc3FH05PTkWgNAFoLL6/+taIHh2unOk2XnFTM=";
 
   passthru.updateScript = nix-update-script { };
 

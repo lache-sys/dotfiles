@@ -3,7 +3,7 @@
 {
   programs = {
     ranger = {
-      enable = true;
+      enable = false;
       aliases = {
         e = "edit";
         q = "quit";

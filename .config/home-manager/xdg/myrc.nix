@@ -75,7 +75,7 @@
           }
           function flac2m4a_main () {
             for i in *.flac; do
-              ffmpeg -i ''${i} -acodec alac -vcodec copy $(basename ''${i} .flac).m4a
+              ffmpeg -i ''${i} -acodec alac -vn $(basename ''${i} .flac).m4a
             done
             return 0
           }

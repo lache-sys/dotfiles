@@ -100,18 +100,15 @@ in
       pkgs.cdrtools
       pkgs.chafa
       pkgs.clamav
-      pkgs.colima
       pkgs.cmake
-      pkgs.colima
       pkgs.coreutils
       pkgs.cuetools
       pkgs.deno
-      pkgs.dexed
       pkgs.dmtx-utils
       pkgs.docker
       pkgs.docker-compose
       pkgs.docutils
-#       pkgs.dolphin-emu
+      pkgs.dolphin-emu
       pkgs.dos2unix
       pkgs.dosbox-x
       pkgs.dvdauthor
@@ -121,12 +118,13 @@ in
       pkgs.fastfetch
       pkgs.fclones
       pkgs.fdupes
-      pkgs.ffmpeg-full
+      pkgs.ffmpeg
       pkgs.ffms
       pkgs.flac
       pkgs.flex
       pkgs.fluidsynth
       pkgs.fontconfig
+      pkgs.forgejo-cli
       pkgs.freepats
       pkgs.fzf
       pkgs.gcc
@@ -162,9 +160,7 @@ in
       pkgs.libplacebo
       pkgs.libwebp
       pkgs.llvm
-      pkgs.mame
       pkgs.markdown-toc
-      pkgs.mcomix
       pkgs.mediainfo
       pkgs.melonds
       pkgs.meson
@@ -179,7 +175,6 @@ in
       pkgs.noto-fonts-cjk-serif
       pkgs.openjdk
       pkgs.openssl
-      pkgs.OVMFFull
       pkgs.pandoc
       pkgs.paperkey
       pkgs.parallel
@@ -221,8 +216,7 @@ in
       rounded-l-mgenplus
       rounded-mgenplus
       rounded-x-mgenplus
-      rusty-backup
-      segno
+#       rusty-backup
       textcolor
       x5y8pxnegaclip
       x5y8pxnegatape
@@ -239,7 +233,9 @@ in
       pkgs.brewCasks.cryptomator
       pkgs.brewCasks.discord
       pkgs.brewCasks.handbrake-app
+      pkgs.brewCasks.keka
       pkgs.brewCasks.mactoy
+      pkgs.brewCasks.opendisplay
       pkgs.brewCasks.puremac
       pkgs.brewCasks.quicklook-video
       pkgs.brewCasks.syntax-highlight

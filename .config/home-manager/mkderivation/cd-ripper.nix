@@ -7,7 +7,7 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "cd-ripper";
-  version = "1.0";
+  version = "1.0.1";
   pyproject = true;
 
   src = fetchFromGitea {
@@ -15,7 +15,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     owner = "lache-sys";
     repo = "cd-ripper";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-NDwLRLzoLlP+oZ6VbihLvyaiRr/aETUx41GHIGGkek8=";
+    hash = "sha256-MeW/edL8WYbwPU+n3VusuWTu9SgQhPpaXp96HKHKfhM=";
   };
 
   build-system = [

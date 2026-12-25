@@ -7,7 +7,7 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "prn";
-  version = "1.0";
+  version = "1.0.2";
   pyproject = true;
 
   src = fetchFromGitea {
@@ -15,7 +15,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     owner = "lache-sys";
     repo = "prn";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-RviAb1og6DrnE8dP73lQJz6A+aEutro5545N5GmBM/w=";
+    hash = "sha256-boO5u4uB4jfLn+TqC2/xtAUsYWHOPJePSeQ/xzmy0zs=";
   };
 
   build-system = [

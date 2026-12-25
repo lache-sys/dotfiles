@@ -41,6 +41,15 @@
           PubkeyAuthentication = true;
           RemoteCommand = "none";
         };
+        TrueNAS = {
+          AddKeysToAgent = "ask";
+          KbdInteractiveAuthentication = false;
+          PasswordAuthentication = false;
+          Port = 22;
+          PreferredAuthentications = "publickey";
+          PubkeyAuthentication = true;
+          RemoteCommand = "none";
+        };
       };
     };
   };

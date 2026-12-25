@@ -7,7 +7,7 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "textcolor";
-  version = "1.0";
+  version = "1.0.2";
   pyproject = true;
 
   src = fetchFromGitea {
@@ -15,7 +15,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     owner = "lache-sys";
     repo = "textcolor";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-EU69PPKxa+Ck4c7+KHSLCsttOdQNjrO/BsDguvwmEGk=";
+    hash = "sha256-RABjooEPnLLuV8l+0U8BDIH47TJzejxZfIJKhD5/3/Y=";
   };
 
   build-system = [
